@@ -1,0 +1,25 @@
+{
+  "name": "sqlite-jonasaula",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/soso1345/Sqlite-JonasAula.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/soso1345/Sqlite-JonasAula/issues"
+  },
+  "homepage": "https://github.com/soso1345/Sqlite-JonasAula#readme",
+  "dependencies": {
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  }
+}
